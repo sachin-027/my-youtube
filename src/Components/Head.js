@@ -50,7 +50,7 @@ const Head = () => {
   };
 
   return (
-    <div className="w-full bg-opacity-75 sticky top-0 z-50 bg-white">
+    <div className="w-full bg-opacity-95 sticky top-0 z-50 bg-white">
       <div className="grid grid-flow-col items-center px-4 sm:px-6 py-3 sm:py-4">
         <div className="flex col-span-1 items-center space-x-4 sm:space-x-6">
           {" "}
@@ -83,7 +83,11 @@ const Head = () => {
               onBlur={() => setTimeout(() => setShowSuggestions(false), 150)}
             />
             <button className="border border-gray-300 px-4 sm:px-5 rounded-r-full bg-gray-100 hover:bg-gray-200 transition">
-              🔍
+              <img
+                className="h-5 sm:h-6 md:h-7 cursor-pointer"
+                alt="serach icon"
+                src="https://cdn-icons-png.flaticon.com/256/159/159848.png"
+              />
             </button>
 
             {/* Search Suggestions Dropdown */}
@@ -93,9 +97,14 @@ const Head = () => {
                   {searchsuggetion.map((s, i) => (
                     <li
                       key={i}
-                      className="py-2 px-3 hover:bg-gray-100 cursor-pointer  text-sm sm:text-base font-medium"
+                      className="flex items-center gap-2 py-2 px-3 hover:bg-gray-100 cursor-pointer text-sm sm:text-base font-medium"
                     >
-                      🔍 {s}
+                      <img
+                        className="h-5 sm:h-6 md:h-7"
+                        alt="search icon"
+                        src="https://cdn-icons-png.flaticon.com/256/159/159848.png"
+                      />
+                      <span>{s}</span>
                     </li>
                   ))}
                 </ul>

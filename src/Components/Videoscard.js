@@ -17,8 +17,8 @@ const Videoscard = ({ info }) => {
         <h3 className="font-semibold text-sm md:text-base line-clamp-2 m-1">
           {title}
         </h3>
-        <p className="text-gray-500 text-3xl md:text-sm font-medium m-1">{channelTitle}</p>
-        <p className="text-gray-500 text-xs md:text-sm font-medium m-1">
+        <p className="text-gray-500 text-sm md:text-sm font-medium m-1">{channelTitle}</p>
+        <p className="text-gray-500 text-sm md:text-sm font-medium m-1">
           {statistics?.viewCount} Views
         </p>
       </div>

@@ -7,7 +7,7 @@ const Sidebar = () => {
   if (!isMenuopen) return null;
 
   return (
-    <div className="w-56 md:w-64 lg:w-72 bg-white shadow-md p-4 h-screen overflow-y-auto fixed left-0 top-16 z-40">
+    <div className="w-56 md:w-64 lg:w-72 bg-white p-4 h-screen overflow-y-auto no-scrollbar fixed left-0 top-16 z-40">
       {/* Main Links */}
       <ul className="space-y-2 text-gray-700 text-base font-medium">
         <li>
